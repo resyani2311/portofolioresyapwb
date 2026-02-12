@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resya | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',Arial,sans-serif;
+}
+
+body{
+  background:#071a2c;
+  color:#fff;
+  scroll-behavior:smooth;
+}
+
+/* SECTION */
+section{
+  padding:120px 60px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.section-box{
+  width:100%;
+  max-width:1200px;
+  background:#0d2a47;
+  padding:60px;
+  border-radius:30px;
+  box-shadow:0 0 40px rgba(77,163,255,.2);
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  left:0;
+  display:flex;
+  align-items:center;
+  padding:20px 80px;
+  background:#071a2c;
+  z-index:1000;
+}
+
+nav h2{
+  font-size:22px;
+  color:#4da3ff;
+}
+
+nav ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+  margin-left:auto;
+  margin-right:25px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#4da3ff;
+}
+
+.btn{
+  background:#4da3ff;
+  padding:10px 22px;
+  border-radius:30px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* HERO */
+.hero-content{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:40px;
+}
+
+.hero-content h1{
+  font-size:48px;
+}
+
+.hero-content span{
+  color:#4da3ff;
+}
+
+.hero-content p{
+  margin:20px 0;
+  color:#cfd8e3;
+}
+
+.hero-img{
+  width:320px;
+  height:320px;
+  border-radius:50%;
+  overflow:hidden;
+  margin:auto;
+}
+
+.hero-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+/* ABOUT */
+.about-content{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.about-content img{
+  width:300px;
+  height:300px;
+  object-fit:cover;
+  border-radius:50%;
+  margin:auto;
+}
+
+.about-content h2{
+  font-size:30px;
+}
+
+.about-content p{
+  margin:20px 0;
+  color:#cfd8e3;
+}
+
+.stats{
+  display:flex;
+  gap:20px;
+}
+
+.stat{
+  background:#071a2c;
+  padding:15px 20px;
+  border-radius:15px;
+}
+
+/* PORTFOLIO */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:#071a2c;
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.card h3{
+  margin-top:15px;
+  color:#4da3ff;
+}
+
+/* MOMENT */
+#moment{
+  padding-top:140px;
+  padding-bottom:140px;
+}
+
+#moment .section-box{
+  padding:80px;
+}
+
+.moment-gallery{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:25px;
+}
+
+.moment-gallery img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:.4s;
+  box-shadow:0 0 25px rgba(77,163,255,.2);
+}
+
+.moment-gallery img:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 40px rgba(77,163,255,.5);
+}
+
+/* SOCIAL */
+.social{
+  position:fixed;
+  right:30px;
+  top:50%;
+  transform:translateY(-50%);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.social a{
+  width:45px;
+  height:45px;
+  background:#0d2a47;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  color:#fff;
+  transition:.3s;
+}
+
+.social a:hover{
+  background:#4da3ff;
+  transform:scale(1.2);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:20px}
+  .hero-content,.about-content{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .moment-gallery{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .social{
+    position:static;
+    flex-direction:row;
+    justify-content:center;
+    margin:20px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>RESYA</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Projects</a></li>
+    <li><a href="#moment">Moment</a></li>
+  </ul>
+  <a href="mailto:resyanura@gmail.com" class="btn">EMAIL</a>
+</nav>
+
+<!-- HERO -->
+<section>
+  <div class="section-box hero-content">
+    <div>
+      <h1>Hi! I'm <span>Resya</span><br>Web Learner & Designer</h1>
+      <p>Pelajar SMK RPL yang tertarik pada Web Development dan UI/UX Design.</p>
+      <a href="#about" class="btn">About Me</a>
+    </div>
+    <div class="hero-img">
+      <img src="WhatsApp Image 2026-02-05 at 06.29.47.jpeg">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-box about-content">
+    <img src="WhatsApp Image 2026-02-05 at 06.29.47.jpeg">
+    <div>
+      <h2>About Me</h2>
+      <p>
+      Nama saya Resya Nur Aisah Ibrahim. Saya lahir di Karawang, 23 November 2008. 
+      Saat ini saya bersekolah di SMKN 1 Karawang jurusan Rekayasa Perangkat Lunak (RPL). 
+      Saya memiliki minat besar dalam Web Development dan UI/UX Design serta senang mempelajari hal baru.
+      </p>
+      <div class="stats">
+        <div class="stat">HTML & CSS</div>
+        <div class="stat">PHP & MySQL</div>
+        <div class="stat">UI / UX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-box">
+    <h2 style="margin-bottom:40px;">My Hobby</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="@muralliann personal aesthetic.jfif">
+        <h3>Tenis Meja</h3>
+      </div>
+      <div class="card">
+        <img src="𓆩♡𓆪.jfif">
+        <h3>Bernyanyi</h3>
+      </div>
+      <div class="card">
+        <img src="download.jfif">
+        <h3>Desain & Estetika</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOMENT -->
+<section id="moment">
+  <div class="section-box">
+    <h2 style="margin-bottom:40px;">My Moment</h2>
+    <div class="moment-gallery">
+      <img src="WhatsApp Image 2026-02-12 at 13.51.23.jpeg">
+      <img src="WhatsApp Image 2026-02-12 at 13.50.56.jpeg">
+      <img src="WhatsApp Image 2026-02-12 at 13.50.03.jpeg">
+      <img src="WhatsApp Image 2026-02-12 at 13.47.30.jpeg">
+      <img src="WhatsApp Image 2026-02-12 at 13.46.46.jpeg">
+      <img src="WhatsApp Image 2026-02-12 at 13.45.54.jpeg">
+    </div>
+  </div>
+</section>
+
+<div class="social">
+  <a href="https://www.instagram.com/ressyaani" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://youtube.com/@resya4095" target="_blank"><i class="fab fa-youtube"></i></a>
+  <a href="https://www.tiktok.com/@rey3316" target="_blank"><i class="fab fa-tiktok"></i></a>
+  <a href="https://github.com/resyani2311" target="_blank"><i class="fab fa-github"></i></a>
+</div>
+
+</body>
+</html>
